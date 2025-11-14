@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Requirement Analysis in Software Development
 
 ## Purpose
@@ -15,3 +16,6 @@ This repository serves as a comprehensive resource for understanding and impleme
 - Learn various requirement elicitation techniques
 - Master requirement documentation and validation
 - Apply requirement analysis to real-world projects
+=======
+# requirement-analysis
+>>>>>>> 5b2f560071acc66985b5f220f74213aa98db8981
